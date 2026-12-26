@@ -1,0 +1,36 @@
+{
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kdu9-muse-ponte@linux-kdu.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "ponte.js"
+      ],
+      "matches": [
+        "https://muse.ai/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "Dá autoplay nas falas da IA no Muse, sem você ter que clicar em nada.",
+  "host_permissions": [
+    "https://muse.ai/*"
+  ],
+  "manifest_version": 3,
+  "name": "KDu9 Voz Viva Muse",
+  "version": "1.6.6",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png",
+    "128": "icon-128.png"
+  }
+}
